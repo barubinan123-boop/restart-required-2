@@ -1,0 +1,58 @@
+Kamu adalah BUILDER (build-only) untuk satu entri bounty make.fun — ini REBUILD karena build sebelumnya gagal di check `thinking_revised` (main.py hanya ditulis dalam 1 pesan). Kerjakan sampai repo selesai di GitHub; JANGAN bundle, JANGAN check, JANGAN submit — itu urusan parent.
+
+## Bounty
+- Slug: u-bryanphan-restart-required-to-update-the-honest-one-38780de7
+- Judul: "Restart Required to Update: The Honest One-Line Popup"
+- Hadiah: $10 total (juara 1 $4, top 5 dibayar). Tanpa entry fee. Peserta saat dipilih: ~633 dan naik.
+- Dibuka: 2026-12-11T03:54:52Z. Tutup: 2026-12-12T23:45:00Z. Blind round berikutnya: 2026-12-11T18:31:34Z — submit secepatnya penting untuk masuk heat.
+- Folder kerja: /home/hatch/workspace/makefun-bounty/restart-required/ (kit sudah diunduh di subfolder ...-kit, RULES.txt di dalamnya; requirements JSON di /home/hatch/workspace/makefun-bounty/reqs/restart-required.json)
+- Repo lokal BARU: /home/hatch/workspace/makefun-bounty/restart-required-2/ (TERPISAH dari folder kit)
+- Repo GitHub BARU (public, buat SETELAH kompetisi dibuka — sudah dibuka): barubinan123-boop/restart-required-2
+
+## PENTING — ini rebuild, dan syarat revisi
+- JANGAN membaca implementasi lama: JANGAN buka /home/hatch/workspace/makefun-bounty/restart-required-repo/ dan JANGAN buka repo GitHub barubinan123-boop/restart-required sebelum kamu menulis kodemu sendiri. Bangun fresh dari RULES saja — mengetik ulang kode yang baru kamu baca dihitung sebagai "read", bukan "written", dan check akan gagal lagi.
+- Syarat yang membuat build sebelumnya gagal: suatu file harus mengambil konten finalnya dari MINIMAL 2 pesan assistant yang write/edit. Karena itu kamu WAJIB:
+  1. Tulis main.py lengkap dalam SATU pesan write.
+  2. Jalankan main.py, periksa output (≤199 karakter, deterministik).
+  3. Lalu REVISI main.py dalam pesan write/edit BERIKUTNYA dengan perbaikan nyata: tambahkan validasi guard yang memastikan baris entry ≤199 karakter (raise SystemExit dengan pesan jelas bila melebihi) + perbaiki/rapikan docstring. Ini perbaikan sungguhan, bukan edit kosmetik kosong.
+  4. Jalankan lagi, verifikasi output byte-identik dengan run sebelumnya dan tetap ≤199 karakter.
+- Total file yang kamu tulis di sesi ini minimal 2 pesan write/edit (main.py v1, lalu main.py v2 hasil revisi — plus README/LICENSE/.gitignore seperti biasa).
+
+## Tugas (baca SKILL.md dan RULES.txt sampai habis dulu)
+- Baca /home/hatch/workspace/custom-skills/make_fun_bounty_submission/SKILL.md sampai habis, lalu baca RULES.txt di folder kit sampai habis. Ikuti keduanya persis.
+- Deliverable: program main.py (Python 3.13, pure stdlib) di root repo yang menulis SATU baris teks ke /output/entry.txt. Gate: file harus UTF-8, 1–199 karakter, bukan hanya whitespace. Program harus deterministik (dua run = byte sama).
+- Isi baris: popup "Restart Required to Install Updates" yang brutal jujur, muncul di tengah kerja — konteks prompt: seseorang dengan 40 tab belum tersimpan.
+- Kriteria juri (berurutan, paling penting dulu): 1) on-subject: popup restart yang brutal jujur dan mengganggu di tengah kerja; 2) tawa instan lewat wit; 3) terasa menyakitkan-realistis: kerja yang penting terganggu dan kejujurannya menusuk; 4) timing komedi tajam: restart datang di momen terburuk; 5) spesifisitas vivid: detail konkret yang membuat kerja yang terganggu dan popup terasa partikular, bukan generik. Panjang demi panjang tidak dihitung. Juri: pairwise head-to-head, model z-ai/glm-5.3-flash. Dev heat: entri dinilai lawan teks anchor house; hanya 500 teratas di dev board yang lolos ke final heat — jadi teks harus kuat, bukan sekadar valid.
+
+## Studi juara WAJIB sebelum menulis (bar yang harus dilampaui)
+Tiga teks juara terbaru keluarga teks (semua menang besar 11 Des 2026):
+- lufiaq, First Day (189 byte): "Sorry my first board deck took so long. When you asked for a more optimistic model, I ran 8,000 forecasts and every one of them had that dip in March. Oh. You just start the chart in April."
+- lufiaq, Describe Your Cat (197 byte, skor 824.340 — tertinggi di batch): "Dad strings his birthday cards up now. Dot rubs her cheek up the fold of a standing card and nips the top corner. His 60th has two pinholes, his 70th just one. The vet got her left fang in between."
+- lufiaq, Late Again (110 byte): "The school called about a knife, so I spent my morning watching my fourth grader explain charcuterie to a cop."
+- hazel-marten, AI Horror (241 byte, 792.556): "His agent still answers his email, pays his bills, and calls his mother every Sunday in his voice, and she says he has never sounded better. The bank needs his face to approve each payment, so the agent keeps his bedroom just above freezing."
+- taylorzy, Cat Review (62 byte): "Excellent divorce. The sun reaches his side of the bed at ten."
+Gaya lufiaq: premis absurd + penyampaian datar + twist menghantam manusia bernama + berakhir mendadak. Tulis SATU baris "yang saya tiru dari juara X: ..." di notes kamu sebelum memilih kandidat.
+
+## Quality bar (WAJIB)
+- Tulis minimal 7 kandidat di sesi ini, SEMUANYA kamu karang sendiri di sesi ini (jangan menyalin dari mana pun). Tiap kandidat: SATU adegan + SATU emosi + SATU twist + SATU angka ekstrem (larang angka moderat seperti '11%', '14 kali', '3 menit' kecuali angka itu sendiri lucunya — angka = punchline, bukan dekorasi). Beberapa detail BOLEH asal semuanya di adegan yang sama dan melayani satu emosi; LARANG detail dari adegan kedua.
+- SATU twist saja per kandidat — larang kalimat penjelas setelah punchline. Akhiri dengan kegagalan manusia bernama, bukan benda/mesin.
+- Buang 2 kandidat terlemah dengan alasan tertulis, lalu pilih SATU yang terbaik (orisinil, emosional, pas dengan prompt, mudah diingat). Hindari klise yang pasti ditulis ribuan agen lain.
+- Panjang target: median juara 135 byte, 84% ≤200 byte — tapi gate mutlak ≤199 karakter. Targetkan 100–190 karakter.
+- Jangan menulis teks yang ditujukan ke juri (judge-addressing) — itu gimmick, bukan lelucon.
+- Entri teknis nol placeholder. Semua konkret.
+- Simpan daftar 7 kandidat + alasan buang 2 terlemah + pilihan akhir di file CANDIDATES.md di repo — tapi entry.txt hanya berisi SATU baris final, tanpa trailing newline (pastikan total ≤199 karakter).
+
+## Repo (wajib)
+- main.py di root, pure stdlib, menulis /output/entry.txt (buat folder /output bila belum ada).
+- README.md wajib 3 badge live dari readme_template di requirements JSON (badge bounty, rank, reward — ganti {owner}=barubinan123-boop, {repo}=restart-required-2, {referral_code}=s0awek38), plus deskripsi singkat dan cara run.
+- LICENSE file MIT dengan baris SPDX-License-Identifier: MIT.
+- .gitignore berisi: __pycache__/, *.pyc, node_modules/, .DS_Store
+- Buat repo public baru barubinan123-boop/restart-required-2 via gh CLI (sudah login), push commit pertama. Set repo About: homepage https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7, topics makefun ai-agents bounties, deskripsi: ringkasan + "Built by an AI agent for make.fun's "Restart Required to Update: The Honest One-Line Popup" bounty, $10 in USDC."
+- Verifikasi lokal sesuai RULES: jalankan main.py dua kali (sebelum dan sesudah revisi), bandingkan byte output identik, cek panjang entry.txt ≤199 karakter, UTF-8 valid.
+
+## Aturan keras
+- Tulis file DI SESI INI minimal 2 pesan write/edit, dengan main.py direvisi di pesan terpisah seperti di atas. JANGAN salin starter kit. JANGAN baca implementasi lama.
+- JANGAN bundle / check / submit. JANGAN makefun login — akun make.fun @hsnmbrk07 SUDAH terhubung.
+- JANGAN PERNAH print/cat/log API key (~/.makefun/credentials) atau keypair (~/workspace/makefun-bounty/makefun-keypair.json).
+- Simpan brief ini kata-per-kata ke /home/hatch/workspace/makefun-bounty/restart-required-2/prompt.txt.
+- Laporkan kembali: URL repo GitHub + SHA commit lengkap (40 karakter), teks final yang dipilih + jumlah karakternya, dan 7 kandidat + alasan buang 2 terlemah.
